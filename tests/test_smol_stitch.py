@@ -3,10 +3,12 @@
 import http.client
 import os
 import shutil
+import socket
 import ssl
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 import xml.etree.ElementTree as ET
 
@@ -84,9 +86,10 @@ class SendOverWiFi(unittest.TestCase):
         self.srv.shutdown()
         self.srv.server_close()
 
-    def test_python_default_tls_cannot_talk_to_the_machine(self):
-        # Why wlan relaxes its TLS settings: the machine offers only
-        # static-RSA ciphers, which Python's defaults leave out.
+    def test_python_default_tls_cannot_talk_to_a_static_rsa_machine(self):
+        # Why wlan relaxes its TLS settings: machines reported by other
+        # projects offer only static-RSA ciphers, which Python's defaults
+        # leave out. (SE700 firmware 1.72 takes ECDHE, which they allow.)
         ctx = ssl.create_default_context()
         ctx.check_hostname = False
         ctx.verify_mode = ssl.CERT_NONE
@@ -119,6 +122,34 @@ class SendOverWiFi(unittest.TestCase):
         with tempfile.NamedTemporaryFile(suffix=".jef") as f:
             with self.assertRaises(wlan.MachineError):
                 wlan.send("127.0.0.1", f.name)
+
+    def test_wake_returns_once_the_machine_answers(self):
+        self.assertTrue(wlan.wake("127.0.0.1", seconds=5))
+
+    def test_wake_gives_up_at_once_where_nothing_listens(self):
+        # A refused connection means an awake device that isn't a machine:
+        # no point knocking for 35 seconds.
+        with socket.socket() as s:
+            s.bind(("127.0.0.1", 0))
+            wlan.PORT = s.getsockname()[1]
+        start = time.monotonic()
+        self.assertFalse(wlan.wake("127.0.0.1", seconds=10))
+        self.assertLess(time.monotonic() - start, 2)
+
+    def test_wake_and_ask_waits_out_a_machine_that_hangs_up_while_waking(self):
+        # Seen on a real SE700: the port opens, then the first requests
+        # drop (Python's and curl's both) before the web server answers.
+        self.srv.groggy = 4   # two per request: Python, then curl
+        with self.assertRaises(wlan.Unreachable):
+            wlan.info("127.0.0.1")
+        i = wlan.wake_and_ask("127.0.0.1", seconds=10)
+        self.assertEqual(i["name"], "Test SE700")
+
+    def test_wake_and_ask_returns_none_where_nothing_listens(self):
+        with socket.socket() as s:
+            s.bind(("127.0.0.1", 0))
+            wlan.PORT = s.getsockname()[1]
+        self.assertIsNone(wlan.wake_and_ask("127.0.0.1", seconds=5))
 
     def test_curl_fallback_speaks_to_the_machine(self):
         code, body = wlan._curl_request("127.0.0.1", "GET", "/info", None,

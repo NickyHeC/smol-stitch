@@ -334,7 +334,7 @@ def _pick_machine(args):
 
 
 def _find_one():
-    say("Looking for the machine on this Wi-Fi (about 10 seconds) ...")
+    say("Looking for the machine on this Wi-Fi (up to 45 seconds if it's asleep) ...")
     hits = wlan.find()
     if not hits:
         fail("No Brother machine answered. Check:\n"
@@ -373,7 +373,11 @@ def cmd_send(args):
             fail("This file won't work on the SE700:\n    " + "\n    ".join(blockers))
     ip, i = _pick_machine(args)
     try:
-        i = i or wlan.info(ip)
+        if i is None:
+            say("Waking the machine's Wi-Fi (it sleeps when idle; up to 35 seconds) ...")
+            i = wlan.wake_and_ask(ip)
+            if i is None:
+                raise OSError("no answer")
         if not wlan.takes_designs(i):
             fail(f"The machine at {ip} doesn't take designs over Wi-Fi.")
         size = wlan.send(ip, path)

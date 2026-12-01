@@ -1,8 +1,10 @@
 """A stand-in for the SE700's Wi-Fi side, for tests.
 
 Serves /info and /sewing/sewing.cgi like the machine, over HTTPS limited to
-TLS 1.2 with static-RSA ciphers (as the machine is), with a self-signed
-certificate. Records each upload so tests can compare bytes.
+TLS 1.2 with static-RSA ciphers (the strictest case other projects report;
+SE700 firmware 1.72 takes ECDHE instead), with a self-signed
+certificate. Records each upload so tests can compare bytes. Set `groggy`
+to hang up on that many connections first, like a machine still waking.
 """
 
 import json
@@ -27,6 +29,12 @@ STATUS_XML = ("<?xml version=\"1.0\"?><respose_info><error_code>0</error_code>"
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *a):
         pass
+
+    def handle(self):
+        if self.server.groggy > 0:            # still waking: hang up unanswered
+            self.server.groggy -= 1
+            return
+        super().handle()
 
     def _reply(self, code, body=b"", ctype="text/xml"):
         self.send_response(code)
@@ -61,7 +69,7 @@ class Handler(BaseHTTPRequestHandler):
 
 def start(free=900000, tls=True):
     srv = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
-    srv.free, srv.uploads = free, []
+    srv.free, srv.uploads, srv.groggy = free, [], 0
     if tls:
         d = tempfile.mkdtemp()
         key, crt = os.path.join(d, "k.pem"), os.path.join(d, "c.pem")

@@ -40,10 +40,17 @@ needed to use the Wi-Fi. It isn't.
 
 The protocol, as implemented in `smol_stitch/wlan.py`:
 
-- HTTPS on port 443, self-signed certificate, TLS 1.2 with only static-RSA
-  key exchange. Python's defaults refuse those ciphers (a test in
-  `tests/` proves it), so `wlan.py` relaxes them for that one local
+- HTTPS on port 443, self-signed certificate, TLS 1.2. Firmware differs:
+  our SE700 (firmware 1.72, tested 2026-11-30) accepts only ECDHE-RSA
+  ciphers and refuses static RSA; other projects report machines that
+  accept only static RSA, which Python's defaults refuse (a test in
+  `tests/` proves that part). `wlan.py` allows both for that one local
   connection and falls back to the system `curl` if needed.
+- The machine's Wi-Fi sleeps when idle. Measured on our SE700: the first
+  knock went unanswered for about 20 seconds, then it answered in under
+  one. `find` asks every address, then keeps knocking on the devices
+  present on the network for up to 35 seconds; `send` wakes the
+  remembered machine the same way.
 - `GET /info`: JSON naming the machine, its field (0.1 mm units) and APIs
   (`pedxml` means it takes designs).
 - `POST /sewing/sewing.cgi` with `req_appstate=2`: memory status.
@@ -132,7 +139,12 @@ thread joins them there, to snip if it shows.
 ## What's left to verify on the real machine
 
 1. First Wi-Fi send to the SE700 (and which "pocket" key name its screen
-   uses, to tighten the on-screen steps).
+   uses, to tighten the on-screen steps). Finding and sending work:
+   on 2026-11-30 `find` found our SE700 (firmware 1.72, field 100 x 100
+   mm) and `send` delivered SMOL-LINE-WHITE.pes; the machine's status then
+   listed one file in the Wi-Fi pocket, and its free memory (of 4 MB) had
+   dropped by exactly the file's 10,331 bytes. Still to confirm: the
+   on-screen key names.
 2. A practice sew of `SMOL-TEE.pes` on scrap: check the satin hand and the
    small letters (the "a" and "e" counters are about 1 mm).
 3. Whether the SE700 reads exFAT sticks (Brother doesn't say).

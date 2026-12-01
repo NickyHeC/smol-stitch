@@ -43,7 +43,9 @@ Wi-Fi:
 3. Tell them the on-machine steps the command prints (pocket key, Wi-Fi
    pocket, design, Set). The Wi-Fi pocket empties at power-off.
 
-If `find` finds nothing, go through, in order: machine screen awake; its
+The machine's Wi-Fi sleeps when idle, so `find` and `send` may wait up to
+about 45 seconds for it to wake; that's normal. If `find` finds nothing,
+go through, in order: machine screen awake; its
 Wi-Fi on and on the same 2.4 GHz network (not a guest network); macOS
 Local Network permission for Terminal (System Settings > Privacy &
 Security > Local Network); then `--to` with the IP shown in the machine's
