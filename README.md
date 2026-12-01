@@ -24,6 +24,7 @@ it) and follow its `-steps.md` checklist.
 | [SMOL-TEE.pes](designs/smol/ready/SMOL-TEE.pes) | T-shirt, left chest, 76 mm |
 | [SMOL-HOODIE.pes](designs/smol/ready/SMOL-HOODIE.pes) | Hoodie, left chest, 85 mm |
 | [SMOL-HOODIE-WHITE.pes](designs/smol/ready/SMOL-HOODIE-WHITE.pes) | Same, white thread for dark hoodies |
+| [SMOL-LINE-WHITE.pes](designs/smol/ready/SMOL-LINE-WHITE.pes) | "smol machines" on one line in satin (Montserrat), 95 x 9 mm, white thread for a dark sweatshirt |
 | [SMOL-TOTE.pes](designs/smol/ready/SMOL-TOTE.pes) | Tote bag, 95 mm |
 | [SMOL-CAP-PATCH.pes](designs/smol/ready/SMOL-CAP-PATCH.pes) | Hand patch for a cap, 42 x 46 mm |
 | [SMOL-HAND-PATCH.pes](designs/smol/ready/SMOL-HAND-PATCH.pes) | Bigger hand patch, 66 x 70 mm |

@@ -40,6 +40,7 @@ These are already made and checked. Pick the one for your item:
 | `designs/smol/ready/SMOL-TEE.pes` | T-shirt, left chest | 76 x 34 mm |
 | `designs/smol/ready/SMOL-HOODIE.pes` | Hoodie or sweatshirt, left chest | 85 x 38 mm |
 | `designs/smol/ready/SMOL-HOODIE-WHITE.pes` | Same, labeled for white thread (dark garments) | 85 x 38 mm |
+| `designs/smol/ready/SMOL-LINE-WHITE.pes` | Sweatshirt or hoodie, left chest: "smol machines" on one line in satin (Montserrat), white thread. Use a topper on fleece. | 95 x 9 mm |
 | `designs/smol/ready/SMOL-TOTE.pes` | Canvas tote, center | 95 x 42 mm |
 | `designs/smol/ready/SMOL-CAP-PATCH.pes` | Hand patch to put on a cap | 42 x 46 mm |
 | `designs/smol/ready/SMOL-HAND-PATCH.pes` | Bigger hand patch | 66 x 70 mm |

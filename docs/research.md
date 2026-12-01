@@ -114,6 +114,21 @@ ZigZag's own numbers (size to 0.1 mm) and on hand-built stitch streams
 covering short, long, jump and color-change records. The 64-color PEC
 palette is in `smol_stitch/threads.py`.
 
+## The Smol wordmark's font
+
+The logo files name no font: the wordmark is outlines traced from an image.
+Laid over the same words typed in Montserrat (Julieta Ulanovsky's own files,
+github.com/JulietaUla/Montserrat, SIL Open Font License), every letter
+shape matches, at the font's default spacing. On the variable font the best
+weight is 650 (between SemiBold 600 and Bold 700): 83.5% overlap for
+"machines" and 79.4% for "smol"; the rest is the tracing's lumpy edges.
+
+`designs/smol/smol-line.svg` is set in Montserrat 650, so its edges are the
+font's own and sew cleaner than the traced logo. Its outlines were made with
+macOS CoreText from the variable font. Sewn as satin at 9 mm tall, the "e"
+and "s" end 1.2 mm apart at the baseline, too close for a jump: one short
+thread joins them there, to snip if it shows.
+
 ## What's left to verify on the real machine
 
 1. First Wi-Fi send to the SE700 (and which "pocket" key name its screen
