@@ -1,0 +1,28 @@
+smol-stitch
+Copyright (c) 2026 the smol-stitch authors
+
+Third-party work this project uses or learned from:
+
+ZigZag (https://github.com/simpsoka/zigzag), Apache License 2.0.
+  The stitch engine. smol-stitch runs its command line; it is installed
+  separately by `smol-stitch setup` and is not included here.
+
+Brother Wireless LAN protocol (the one Design Database Transfer uses), as
+documented by these projects. smol_stitch/wlan.py is an independent
+implementation written from their descriptions:
+  Mac Stitch Drop (https://github.com/george-vice/mac-stitch-drop), MIT
+  Ember Bridge (https://github.com/EmberSoftwareInc/ember-bridge), MIT
+  Brother Embroidery Connect (https://github.com/evozago/brother-embroidery-connect), MIT
+  Brother WiFi Transfer (https://github.com/tminichetti/brother-wifi-transfer)
+  ZigZag's src/machine/wlan.rs, Apache License 2.0
+
+PES/PEC file layout: as written by pyembroidery
+(https://github.com/EmbroidePy/pyembroidery), MIT, Copyright (c) 2018 Tatarize.
+
+Machine facts: Brother SE700 Operation Manual (product code 888-P10).
+
+The Smol Machines logo in designs/smol/ belongs to smol machines, inc. and
+is included for Smol Machines merch only.
+
+"Brother" is a trademark of Brother Industries. This project is not
+affiliated with or endorsed by Brother.
