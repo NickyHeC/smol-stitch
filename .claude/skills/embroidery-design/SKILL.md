@@ -37,16 +37,19 @@ explain each in one plain sentence, and show the preview image every time.
    Stitch types come from group or layer names (ZigZag tokens):
    - `fill` (default): areas and anything over about 7 mm wide.
    - `satin`: strokes and narrow shapes 1 to 7 mm wide (glossy, smooth).
-     Satin on complex letter shapes can get messy: keep text as fill.
+     Bold letters sew well as satin; if a letter comes out ragged in the
+     preview, sew that text as fill.
    - `run`: hairlines under 1 mm (`r=3` for a bold triple run).
    - Settings in the same name: `a=45` fill angle, `pc=0.3` pull
      compensation, `t=000000` thread color.
-   Example: `<g id="hand satin">...</g><g id="wordmark fill">...</g>`
+   Example: `<g id="hand satin">...</g><g id="wordmark satin">...</g>`
    (this is how `designs/smol/smol-logo.svg` is built).
 5. Run `./smol-stitch make <svg> --for <item>` and read the output:
    size, stitches, threads, and the engine notes file. Notes like "Only
    1.3 mm wide: Satin looks cleaner" are hints for step 4; "too small to
-   fill" means enlarge or drop that piece.
+   fill" means enlarge or drop that piece. "more than one hole ... filled
+   instead" on a shape that sewed as satin at another size: try a
+   slightly smaller `--width`.
 6. Show the `-preview.png` (`-preview-dark.png` for white thread; Read it,
    then send it to the person). Compare
    it with the original. Iterate on step 4 until it reads well at actual

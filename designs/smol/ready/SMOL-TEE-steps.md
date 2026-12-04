@@ -1,7 +1,7 @@
 # SMOL-TEE: T-shirt, left chest
 
-Design 76 x 34 mm, 2,599 stitches, about
-9 minutes. Full guide: `docs/00-start-here.md`.
+Design 76 x 34 mm, 2,320 stitches, about
+8 minutes. Full guide: `docs/00-start-here.md`.
 
 ## Have ready
 - Stabilizer: No-show mesh cut-away (fusible, about 1.5 oz). Cut a piece 25 x 25 cm.
@@ -9,7 +9,7 @@ Design 76 x 34 mm, 2,599 stitches, about
 - Bobbin: white 60 wt embroidery bobbin thread (the pre-wound one that came with the machine is fine).
 - Top thread, in sewing order:
 
-1. **Black** (2,599 stitches)
+1. **Black** (2,320 stitches)
 
 ## Mark where it goes
 Center of the logo about 18 cm (7 in) below where the shoulder seam meets the collar, and 9 to 10 cm (3.5 to 4 in) toward the wearer's left of the center front. For a small or fitted shirt, 15 cm (6 in) down.

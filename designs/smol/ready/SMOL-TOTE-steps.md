@@ -1,7 +1,7 @@
 # SMOL-TOTE: Canvas tote bag, center front
 
-Design 95 x 42 mm, 3,212 stitches, about
-11 minutes. Full guide: `docs/00-start-here.md`.
+Design 95 x 42 mm, 2,882 stitches, about
+10 minutes. Full guide: `docs/00-start-here.md`.
 
 ## Have ready
 - Stabilizer: Medium tear-away. Cut a piece 25 x 25 cm.
@@ -9,7 +9,7 @@ Design 95 x 42 mm, 3,212 stitches, about
 - Bobbin: white 60 wt embroidery bobbin thread (the pre-wound one that came with the machine is fine).
 - Top thread, in sewing order:
 
-1. **Black** (3,212 stitches)
+1. **Black** (2,882 stitches)
 
 ## Mark where it goes
 Centered left to right; top of the logo about 8 cm (3 in) below the top hem. Turn the bag inside out first so only one layer goes in the hoop.

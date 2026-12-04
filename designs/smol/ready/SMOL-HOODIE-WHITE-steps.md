@@ -1,7 +1,7 @@
 # SMOL-HOODIE-WHITE: Hoodie or sweatshirt, left chest
 
-Design 85 x 38 mm, 3,301 stitches, about
-12 minutes. Full guide: `docs/00-start-here.md`.
+Design 85 x 38 mm, 2,656 stitches, about
+9 minutes. Full guide: `docs/00-start-here.md`.
 
 ## Have ready
 - Stabilizer: Medium cut-away (2.5 oz). Cut a piece 25 x 25 cm.
@@ -10,7 +10,7 @@ Design 85 x 38 mm, 3,301 stitches, about
 - Bobbin: white 60 wt embroidery bobbin thread (the pre-wound one that came with the machine is fine).
 - Top thread, in sewing order:
 
-1. **White** (3,301 stitches)
+1. **White** (2,656 stitches)
 
 ## Mark where it goes
 Center of the logo about 20 cm (8 in) below where the shoulder seam meets the hood, 9 to 10 cm (3.5 to 4 in) toward the wearer's left of the center front. Unzip a zip hoodie and hoop the left panel only.

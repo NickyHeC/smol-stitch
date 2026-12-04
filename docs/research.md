@@ -108,9 +108,14 @@ Measured on the Smol Machines logo (website SVG, black on white):
 |---|---|
 | Website SVG as is | 3 thread colors, about 11,000 stitches: the white shapes were sewn in white thread. |
 | White shapes removed, all fill | 1 color, about 2,900 stitches, clean. ZigZag warns some 1.3 mm lines would look cleaner as satin. |
-| Everything satin | Hand looks great; letters get messy. |
-| **Hand satin, wordmark fill** (`designs/smol/smol-logo.svg`) | **Best.** About 2,600 stitches at 76 mm. Used for the ready-made files. |
+| Hand satin, wordmark fill | Clean, about 2,600 stitches at 76 mm. ZigZag suggests satin for the narrow letter strokes. |
+| **Hand and wordmark satin** (`designs/smol/smol-logo.svg`) | **Best.** Glossier letters, about 2,300 stitches at 76 mm. Used for the ready-made files. ZigZag warns that parts of some letters are under 1 mm wide; the preview shows them clean. |
 | Traced from a PNG render | Works, 1 color, but letter edges are less crisp and size is capped at 80 mm. |
+
+One catch: at the tee's default size (it lands at 76.2 mm), ZigZag 0.1.15
+reads one part of the hand as a shape with holes and sews it as fill, not
+satin, which looks worse. `SMOL-TEE` is made with `--width 75.5`, which
+avoids it. The hoodie and tote sizes don't have the problem.
 
 ## PES files
 

@@ -30,7 +30,7 @@ use** (see [NOTICE](NOTICE)).
 | [SMOL-CAP-PATCH.pes](designs/smol/ready/SMOL-CAP-PATCH.pes) | Hand patch for a cap, 42 x 46 mm |
 | [SMOL-HAND-PATCH.pes](designs/smol/ready/SMOL-HAND-PATCH.pes) | Bigger hand patch, 66 x 70 mm |
 
-![SMOL-TEE preview](designs/smol/ready/SMOL-TEE-preview.png)
+<img src="designs/smol/ready/SMOL-TEE-preview.png" alt="SMOL-TEE preview" width="320">
 
 ## Reference build: another company's logo
 
