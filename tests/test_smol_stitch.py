@@ -11,6 +11,7 @@ import tempfile
 import time
 import unittest
 import xml.etree.ElementTree as ET
+import zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
@@ -66,6 +67,18 @@ class ReadPES(unittest.TestCase):
         block = bytes([0x00, 0x00, 0x84, 0xB0, 0x00, 0xFF])   # +1200 (120 mm)
         d = pes.parse(pes_bytes(block))
         self.assertTrue(any("hoop" in p for p in pes.problems(d)))
+
+    def test_white_thread_preview_is_drawn_on_dark_fabric(self):
+        block = bytes([0x00, 0x00, 0x0A, 0x00, 0xFF])
+        for colors, fabric in (((29,), pes.DARK_FABRIC), ((20,), pes.LIGHT_FABRIC)):
+            with tempfile.TemporaryDirectory() as t:
+                out = os.path.join(t, "p.png")
+                pes.render_png(pes.parse(pes_bytes(block, colors=colors)), out)
+                with open(out, "rb") as f:
+                    png = f.read()
+                start = png.index(b"IDAT") + 4
+                corner = zlib.decompress(png[start:png.index(b"IEND") - 8])[1:4]
+                self.assertEqual(tuple(corner), fabric, colors)
 
     def test_preview_is_a_png(self):
         with tempfile.TemporaryDirectory() as t:

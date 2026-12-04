@@ -47,7 +47,8 @@ explain each in one plain sentence, and show the preview image every time.
    size, stitches, threads, and the engine notes file. Notes like "Only
    1.3 mm wide: Satin looks cleaner" are hints for step 4; "too small to
    fill" means enlarge or drop that piece.
-6. Show the `-preview.png` (Read it, then send it to the person). Compare
+6. Show the `-preview.png` (`-preview-dark.png` for white thread; Read it,
+   then send it to the person). Compare
    it with the original. Iterate on step 4 until it reads well at actual
    size; two or three rounds is normal.
 7. Hand off: the `.pes` path and its `-steps.md` checklist. Offer to send

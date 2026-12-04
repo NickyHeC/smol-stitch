@@ -213,11 +213,25 @@ def _png(width, height, rgb_rows):
             + chunk(b"IEND", b""))
 
 
-def render_png(design, path, px_per_mm=8, fabric=(244, 241, 234)):
-    """Draw the stitches (thread colors, jumps left out) to a PNG.
+LIGHT_FABRIC = (244, 241, 234)
+DARK_FABRIC = (34, 34, 38)
+
+
+def is_light(design):
+    """True if every thread is pale (white, cream...): it's meant for a
+    dark garment, and on a light preview it can't be seen."""
+    rgbs = [threads.by_index(i)[1] for i in design.colors]
+    return bool(rgbs) and all(0.299 * r + 0.587 * g + 0.114 * b > 180 for r, g, b in rgbs)
+
+
+def render_png(design, path, px_per_mm=8, fabric=None):
+    """Draw the stitches (thread colors, jumps left out) to a PNG, on dark
+    fabric when the threads are pale.
 
     Standard library only, so `check` works on any Mac with Python 3.
     """
+    if fabric is None:
+        fabric = DARK_FABRIC if is_light(design) else LIGHT_FABRIC
     hoop = int(SE700_FIELD_MM * px_per_mm) + 40
     img = [bytearray(fabric * hoop) for _ in range(hoop)]
     x0, y0, x1, y1 = design.bounds

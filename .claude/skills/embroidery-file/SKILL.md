@@ -26,7 +26,8 @@ input.
   For design changes, use the embroidery-design skill first.
 - Read the output. Lines starting `✗` are blockers (too big, too many
   stitches): fix and remake. Lines starting `•` are advice.
-- Show the person `<out>/<NAME>-preview.png`.
+- Show the person `<out>/<NAME>-preview.png`, or `<NAME>-preview-dark.png`
+  for white thread (pale thread vanishes on the light preview).
 
 ## 2. Check any PES
 

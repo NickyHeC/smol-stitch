@@ -191,6 +191,9 @@ def cmd_make(args):
 
     engine.convert(binary, staged, [preview, sheet], fabric=preset["fabric"], hat=hat)
     design = pes.read(pes_path)
+    if pes.is_light(design):
+        # The engine draws on light fabric, where pale thread disappears.
+        pes.render_png(design, os.path.join(out, f"{name}-preview-dark.png"))
     if getattr(build, "removed", 0):
         say(f"  • Took out {build.removed} white background shape(s): the fabric shows there.")
     _report(design, pes_path, preset, notes, out, name)
@@ -224,6 +227,8 @@ def _report(design, pes_path, preset, notes, out, name):
         f"  Files in {out}/:",
         f"    {name}.pes               the file for the machine",
         f"    {name}-preview.png       what it will look like",
+        *([f"    {name}-preview-dark.png  the same on a dark garment"]
+          if pes.is_light(design) else []),
         f"    {name}-worksheet.html    printable thread list",
         f"    {name}-steps.md          your step-by-step checklist",
         "",
