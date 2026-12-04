@@ -18,7 +18,7 @@ Put the garment on a table, smooth, right side up.
 | Hoodie, left chest | About **20 cm (8 in) down** from where the shoulder seam meets the hood, 9 to 10 cm toward the wearer's left of the center. Zip hoodie: left panel only, unzipped. |
 | Tote | Centered left to right; the **top** of the logo about **8 cm (3 in) below the top hem**. Turn it inside out first so only one layer goes in the hoop. |
 | Patch | Center of a 25 x 25 cm piece of twill or felt. |
-| Sleeve | Outside of the sleeve, bottom of the logo 2.5 cm (1 in) above the hem. |
+| Sleeve | Outside of the sleeve, bottom of the logo 2.5 cm (1 in) above the hem. A T-shirt sleeve is too narrow for the hoop: see [Sleeves](#sleeves). |
 
 "Wearer's left" is on your right when the shirt faces you.
 
@@ -50,13 +50,19 @@ The SE700's hoop has an outer ring (with the screw) and an inner ring.
    has center lines printed on it. Put it in the inner ring and line its
    lines up with your chalk cross (page 65).
 4. Press the inner ring down into the outer ring, keeping the crosses
-   aligned. Take the sheet out.
+   aligned. Take the sheet out. It should take firm thumbs, not force: if
+   it won't go in, loosen the screw a little; if it drops in loosely,
+   take it out and tighten the screw first. The screw makes the hoop
+   tight, not pulling the fabric.
 5. Tighten the screw. Gently smooth out slack from the edges. Tap it: it
    should sound like a drum.
 6. **Knits (tees, hoodies): don't pull.** The fabric in the hoop must look
    the same as lying on the table. Stretched knit snaps back after sewing
    and puckers. Brother's tip: hoop once, take it out without loosening the
    screw, hoop again. It sits more evenly the second time.
+7. **The inner ring pops out?** The fabric was pulled after hooping, or the
+   screw is too loose. Take it out, turn the screw a little tighter, and
+   hoop again without pulling.
 
 Check the back: no fold of the garment trapped underneath the hoop.
 
@@ -110,6 +116,25 @@ thread breaks it stops and beeps; see
 5. Press from the **back** with a towel under the embroidery, so it isn't
    flattened.
 6. Wash inside out, cool, and don't iron directly on the stitches.
+
+## Sleeves
+
+The hoop has to go inside the one layer you sew, and an adult T-shirt
+sleeve is too narrow for the SE700's 4 x 4 in hoop. These are the usual
+home ways around it (common practice, not from Brother's manual):
+
+1. **Make a patch** (easiest): sew the design on twill or felt as below
+   and stitch or iron it onto the sleeve. `SMOL-CAP-PATCH.pes`
+   (42 x 46 mm) is sleeve-sized.
+2. **Open the seam**: unpick the underarm seam from the hem up about
+   15 cm (6 in) so the sleeve lies flat, hoop and sew it like the front
+   of a tee, then sew the seam closed again with a stretch or narrow
+   zigzag stitch (embroidery unit off). Some tees have no underarm seam;
+   this won't work on those.
+3. **Embroider before sewing**, if you make the garment yourself.
+
+Sleeve logos are 40 to 60 mm (1.6 to 2.4 in): `smol-stitch make FILE
+--for sleeve`.
 
 ## Patches (and caps)
 

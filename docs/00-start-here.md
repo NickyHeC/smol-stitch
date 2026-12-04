@@ -26,8 +26,9 @@ hooped flat.
 | 5 | Something went wrong | | [05-troubleshooting.md](05-troubleshooting.md) |
 
 **Do a practice run first.** Sew your first design on a scrap of plain
-cotton (an old pillowcase) with tear-away stabilizer, not on the shirt you
-care about. It costs 15 minutes and shows you every step.
+cotton (an old pillowcase) with tear-away stabilizer (cut-away works too),
+not on the shirt you care about. It costs 15 minutes and shows you every
+step.
 
 ## Step 2: get a stitch file
 

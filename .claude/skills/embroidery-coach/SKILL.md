@@ -36,8 +36,8 @@ Page numbers in those docs refer to Brother's SE700 Operation Manual
 
 1. Confirm supplies for their item (stabilizer, 75/11 needle type, thread
    colors from the `-steps.md`, a full bobbin).
-2. Suggest a practice sew on scrap cotton with tear-away first. Push gently
-   for it on a first ever project.
+2. Suggest a practice sew on scrap cotton with tear-away (or cut-away)
+   first. Push gently for it on a first ever project.
 3. Machine setup (doc 02), skipping parts already done.
 4. Get the design on the machine (embroidery-file skill: send or USB).
 5. Mark the garment, stabilizer, hoop (doc 04). Spend the most care here.

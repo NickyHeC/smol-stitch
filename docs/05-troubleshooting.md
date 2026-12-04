@@ -11,6 +11,8 @@ the needle, or hooping. "Page" means Brother's SE700 Operation Manual.
 | `send` worked but the design isn't on the machine | Look under the **pocket** key, then the **Wi-Fi pocket** (not the machine's memory). It empties when the machine turns off or sleeps: send it again. |
 | The USB stick doesn't show the design | The file must be `.pes` (`.phc`, `.dst`, `.pen` also work). Reformat the stick as **MS-DOS (FAT)** in Disk Utility (erases it) and copy again. Some sticks just don't work with the machine: try another. |
 | "Pattern extends outside the embroidery frame" | The design is bigger than 100 x 100 mm. Run `smol-stitch check FILE.pes`; remake it smaller with `--width`. |
+| `send` says the machine didn't answer, but it's on | A machine that just woke can drop the first requests; `send` keeps asking for about 15 seconds. Touch its screen and send again. |
+| **The inner ring pops out** when you smooth the fabric | Don't pull the fabric to make it tight: the screw does that. Take the ring out, tighten the screw a little, hoop again. |
 | The design is off-center on the garment | Use the arrow keys on the pattern editing screen, then the position check key, before you start. Next time line the embroidery sheet up with your chalk cross. |
 
 ## While it sews
@@ -40,7 +42,7 @@ when you turn it back on whether to continue where you left off.
 | **Loops of top thread on top** | Top tension too loose: turn the dial **up** one. Or re-thread with the foot up. |
 | **Puckering** (fabric wrinkled around the design) | The fabric was stretched in the hoop, or the stabilizer is too light. Knits: cut-away, never tear-away; don't pull the fabric when hooping. A design with lots of fill on a thin tee: make it smaller or use two layers of stabilizer. |
 | **Gaps between the fill and the outline** | The fabric moved: hoop tighter (drum tight but not stretched), use a firmer stabilizer, or spray adhesive. |
-| **Stitches sink into fuzzy fabric** | Use a water-soluble topper on top (fleece, towels, velvet). |
+| **Stitches sink into fuzzy fabric** | Use a water-soluble topper on top (fleece, towels, velvet). A smooth T-shirt doesn't need one. |
 | **Small text is unreadable** | Too small for thread: letters at least 6 mm tall. Remake bigger or drop the text. |
 | **Holes or a stiff patch** | Too dense for the fabric. Remake with `--for` set to the real fabric (knit vs standard). |
 
