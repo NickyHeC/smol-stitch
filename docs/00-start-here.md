@@ -32,9 +32,11 @@ step.
 
 ## Step 2: get a stitch file
 
-### Fast path: the Smol Machines logo, ready to sew
+### Reference files: the Smol Machines logo
 
-These are already made and checked. Pick the one for your item:
+These are already made and checked, one for each item. They show what a
+finished file looks like; the logo is for reference only, not for use
+(see [NOTICE](../NOTICE)). For your own logo, see "Your own logo" below.
 
 | File | For | Size |
 |---|---|---|

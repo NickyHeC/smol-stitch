@@ -14,10 +14,11 @@ Start.
 **New here? Read [docs/00-start-here.md](docs/00-start-here.md).** It
 covers everything from the shopping list to the finished shirt.
 
-## Smol Machines merch, ready to sew
+## Reference builds: the Smol Machines logo
 
-No setup needed: put one of these on a USB stick (or `smol-stitch send`
-it) and follow its `-steps.md` checklist.
+Finished files for one logo on each kind of item, to show how a design is
+sized and stitched for each. **The logo is for reference only, not for
+use** (see [NOTICE](NOTICE)).
 
 | File | For |
 |---|---|
@@ -30,6 +31,14 @@ it) and follow its `-steps.md` checklist.
 | [SMOL-HAND-PATCH.pes](designs/smol/ready/SMOL-HAND-PATCH.pes) | Bigger hand patch, 66 x 70 mm |
 
 ![SMOL-TEE preview](designs/smol/ready/SMOL-TEE-preview.png)
+
+## Reference build: another company's logo
+
+[designs/gt/](designs/gt/) is a round logo made into satin with
+`make --satin --width 65 --thread white`: 65 mm, left chest on a dark
+tee. At 76 mm, where the lines cross, the thread piled up and stitches ran
+over 7 mm; 65 mm sews clean. The logo belongs to General Translation.
+**It is for reference only, not for use** (see [NOTICE](NOTICE)).
 
 ## Install (Mac)
 
@@ -90,5 +99,11 @@ Open this folder in Claude Code. Three skills load automatically:
 
 Tests: `python3 -m unittest discover tests` (includes a stand-in SE700
 that speaks the machine's TLS).
+
+## License
+
+Code and guides: [MIT](LICENSE). The logos and designs in `designs/smol/`
+and `designs/gt/` are not under the license: they are for reference only,
+not for use. See [NOTICE](NOTICE).
 
 Not affiliated with Brother.

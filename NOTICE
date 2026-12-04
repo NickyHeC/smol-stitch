@@ -1,5 +1,7 @@
 smol-stitch
 Copyright (c) 2026 the smol-stitch authors
+The code and guides are under the MIT License (see LICENSE). The logos and
+designs in designs/smol/ and designs/gt/ are not: see below.
 
 Third-party work this project uses or learned from:
 
@@ -21,8 +23,19 @@ PES/PEC file layout: as written by pyembroidery
 
 Machine facts: Brother SE700 Operation Manual (product code 888-P10).
 
-The Smol Machines logo in designs/smol/ belongs to smol machines, inc. and
-is included for Smol Machines merch only.
+The Smol Machines logo, and the stitch files and previews made from it in
+designs/smol/, belong to smol machines, inc. They are not covered by the
+MIT License. They are here for reference only and are not for use.
+
+The General Translation globe logo, and the stitch files and previews
+made from it in designs/gt/, belong to General Translation, Inc. They are
+not covered by the MIT License. They are here for reference only and are
+not for use.
+The logo was taken from generaltranslation.com.
+
+The one-line "smol machines" wordmark (designs/smol/smol-line.svg) is set
+in Montserrat (https://github.com/JulietaUla/Montserrat), SIL Open Font
+License 1.1, Copyright The Montserrat Project Authors.
 
 "Brother" is a trademark of Brother Industries. This project is not
 affiliated with or endorsed by Brother.
